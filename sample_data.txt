@@ -1,0 +1,15 @@
+
+Artificial Intelligence (AI) is intelligence demonstrated by machines.
+Machine Learning is a subset of AI that enables systems to learn from data.
+Deep Learning uses neural networks with many layers to learn complex patterns.
+
+Large Language Models (LLMs) like GPT and BERT are trained on massive text datasets.
+They can generate text, answer questions, summarize documents, and more.
+
+Retrieval-Augmented Generation (RAG) combines information retrieval with text generation.
+In RAG, relevant documents are first retrieved from a knowledge base using embeddings.
+The retrieved context is then passed to an LLM to generate a grounded, accurate answer.
+
+ChromaDB is an open-source vector database used to store and retrieve text embeddings.
+LangChain is a framework for building LLM-powered applications including RAG pipelines.
+Sentence Transformers convert sentences into dense vector embeddings for similarity search.
