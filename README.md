@@ -25,14 +25,11 @@ Answer + Sources
 ## How to Run
 
 ```bash
-# 1. Clone this repo
 git clone https://github.com/KingmakerKou/simple-rag-app
 cd simple-rag-app
 
-# 2. Install dependencies
 pip install -r requirements.txt
 
-# 3. Run the app
 python rag_app.py
 ```
 
